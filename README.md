@@ -13,16 +13,6 @@ A normalized relational database for a local agricultural business, covering **p
 
 Oracle SQL (DDL / DML), Oracle APEX, relational database design
 
-## Repository structure
-
-```
-sql/
-  01_create_tables.sql        schema and constraints
-  02_insert_data.sql          sample data
-  03_analytical_queries.sql   8 analytical queries
-screenshots/                  table list and query results from Oracle APEX
-```
-
 ## How to run
 
 1. Open Oracle APEX (SQL Workshop > SQL Commands) or any Oracle SQL client.
